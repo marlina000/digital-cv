@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Digital CV - Marlina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGASI -->
+  <header>
+    <a href="#home" class="logo">Marlina.</a>
+    <button id="menuBtn" aria-label="Buka menu">☰</button>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact Me</a>
+    </nav>
+    <!-- Pilihan warna tema -->
+    <div class="colors">
+      <button class="dot" style="background:#c2416b" data-color="pink" aria-label="Pink"></button>
+      <button class="dot" style="background:#7552cc" data-color="ungu" aria-label="Ungu"></button>
+      <button class="dot" style="background:#2870c4" data-color="biru" aria-label="Biru"></button>
+    </div>
+    <button id="themeBtn" aria-label="Ganti tema">🌙</button>
+  </header>
+
+  <main>
+    <!-- 1. HOME -->
+    <section id="home" class="hero">
+      <div>
+        <p class="hello">👋 <span id="salam">Halo</span>, saya</p>
+        <h1>Marlina</h1>
+        <h2>Mahasiswa <span id="typing"></span></h2>
+        <p>Selamat datang di portofolio digital saya.</p>
+        <a href="#portfolio" class="btn">Lihat Karya Saya</a>
+      </div>
+      <!-- Foto disimpan di folder ini dengan nama: foto marlina.jpg -->
+      <div class="photo-box">
+        <span class="deco d1">✨</span><span class="deco d2">💗</span>
+        <img src="foto marlina.jpg" alt="Foto Marlina" class="photo">
+        <span class="badge b1">💻 Web</span>
+        <span class="badge b2">📊 Data</span>
+        <span class="badge b3">🎨 Desain</span>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about">
+      <h3>👩‍💻 About Me</h3>
+      <p>Saya mahasiswa Teknologi Informasi di Universitas Teuku Umar, Meulaboh, dengan peminatan Sistem Informasi. Saya pernah Kerja Praktik di PT Telkom Indonesia Witel Aceh Barat.</p>
+    </section>
+
+    <!-- 3. EDUCATION -->
+    <section id="education">
+      <h3>🎓 Education</h3>
+      <div class="card">
+        <h4>Universitas Teuku Umar</h4>
+        <p>Teknologi Informasi, Sistem Informasi</p>
+        <small>2023 - sekarang</small>
+      </div>
+      <div class="card">
+        <h4>SMA Negeri 2 Kuala</h4>
+        <p>IPA</p>
+        <small>2020 - 2023</small>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS: data-level adalah persentase kemampuan -->
+    <section id="skills">
+      <h3>⚡ Skills</h3>
+      <div class="skill"><span>HTML & CSS</span><div class="bar"><i data-level="55"></i></div></div>
+      <div class="skill"><span>Python</span><div class="bar"><i data-level="60"></i></div></div>
+      <div class="skill"><span>Google Apps Script & Sheets</span><div class="bar"><i data-level="50"></i></div></div>
+      <div class="skill"><span>Figma</span><div class="bar"><i data-level="60"></i></div></div>
+      <div class="skill"><span>Social Network Analysis (Gephi)</span><div class="bar"><i data-level="60"></i></div></div>
+      <div class="skill"><span>Canva & CapCut</span><div class="bar"><i data-level="85"></i></div></div>
+    </section>
+
+    <!-- 5. EXPERIENCE & ACHIEVEMENT: details membuat isi bisa dibuka tutup -->
+    <section id="experience">
+      <h3>💼 Experience & Achievement</h3>
+      <details class="card" open>
+        <summary>Kerja Praktik - PT Telkom Indonesia Witel Aceh Barat</summary>
+        <p>Mengerjakan sistem bot Telegram untuk pencatatan dan pelacakan kendala order.</p>
+      </details>
+      <details class="card">
+        <summary>Seminar Kerja Praktik</summary>
+        <p>Mempresentasikan sistem bot Telegram yang dikerjakan selama Kerja Praktik.</p>
+      </details>
+    </section>
+
+    <!-- 6. PORTFOLIO: data-type dipakai untuk filter -->
+    <section id="portfolio">
+      <h3>🗂️ Portfolio</h3>
+      <div class="filters">
+        <button class="filter active" data-filter="all">Semua</button>
+        <button class="filter" data-filter="program">Program & Data</button>
+        <button class="filter" data-filter="desain">Desain & AR</button>
+      </div>
+      <div class="grid">
+        <article class="card project" data-type="program" data-info="Bot Python terhubung ke Google Apps Script dan Google Sheets, dengan peran SuperAdmin dan Sales.">
+          <div class="cover">🤖</div>
+          <h4>Bot Telegram Kendala Order</h4><button class="btn detail">Detail</button>
+        </article>
+        <article class="card project" data-type="program" data-info="Proyek kelompok: mengelompokkan komentar tentang program MBG dengan K-Means di Google Colab.">
+          <div class="cover">📊</div>
+          <h4>Clustering Komentar MBG</h4><button class="btn detail">Detail</button>
+        </article>
+        <article class="card project" data-type="desain" data-info="Tugas UI/UX di Figma: 10 layar aplikasi pemesanan makanan.">
+          <div class="cover">🍜</div>
+          <h4>UI/UX YukMakan</h4><button class="btn detail">Detail</button>
+        </article>
+        <article class="card project" data-type="desain" data-info="Tugas Augmented Reality dengan Unity bertema buah mangga.">
+          <div class="cover">🥭</div>
+          <h4>AR Buah Mangga</h4><button class="btn detail">Detail</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT ME -->
+    <section id="contact">
+      <h3>💌 Contact Me</h3>
+      <p>Email: <span id="email">marrrlina106@gmail.com</span> <button id="copyBtn" class="btn">Salin</button></p>
+      <form id="form">
+        <input id="nama" placeholder="Nama kamu" required>
+        <input id="pengirim" type="email" placeholder="Email kamu" required>
+        <textarea id="pesan" rows="4" placeholder="Pesan" required></textarea>
+        <button class="btn" type="submit">Kirim lewat Email</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- POPUP DETAIL PROYEK -->
+  <dialog id="modal">
+    <h4 id="modalTitle"></h4>
+    <p id="modalText"></p>
+    <button id="closeBtn" class="btn">Tutup</button>
+  </dialog>
+
+  <button id="topBtn" aria-label="Kembali ke atas">↑</button>
+  <footer>© 2026 Marlina - My Digital CV</footer>
+  <script src="script.js"></script>
+</body>
+</html>
