@@ -53,7 +53,13 @@
     <!-- 2. ABOUT ME -->
     <section id="about">
       <h3>👩‍💻 About Me</h3>
-      <p>Saya mahasiswa Teknologi Informasi di Universitas Teuku Umar, Meulaboh, dengan peminatan Sistem Informasi. Saya pernah Kerja Praktik di PT Telkom Indonesia Witel Aceh Barat.</p>
+      <p>Halo, saya Marlina, mahasiswa Teknologi Informasi di Universitas Teuku Umar, Meulaboh, dengan peminatan Sistem Informasi. Saya suka belajar hal-hal yang berkaitan dengan pembuatan sistem, mulai dari website, bot, sampai pengolahan data.</p>
+      <p>Selama kuliah saya sudah mengerjakan beberapa proyek, seperti bot Telegram untuk mencatat kendala order saat Kerja Praktik di PT Telkom Indonesia Witel Aceh Barat, pengelompokan komentar dengan K-Means, dan rancangan aplikasi di Figma. Saya juga terbiasa memakai Canva dan CapCut untuk membuat desain dan video. Lewat website ini saya ingin memperkenalkan diri dan menunjukkan hasil belajar saya.</p>
+      <div class="chips">
+        <div><small>Kampus</small>Universitas Teuku Umar</div>
+        <div><small>Program Studi</small>Teknologi Informasi</div>
+        <div><small>Peminatan</small>Sistem Informasi</div>
+      </div>
     </section>
 
     <!-- 3. EDUCATION -->
@@ -82,17 +88,37 @@
       <div class="skill"><span>Canva & CapCut</span><div class="bar"><i data-level="85"></i></div></div>
     </section>
 
-    <!-- 5. EXPERIENCE & ACHIEVEMENT: details membuat isi bisa dibuka tutup -->
+    <!-- 5. EXPERIENCE & ACHIEVEMENT -->
     <section id="experience">
       <h3>💼 Experience & Achievement</h3>
-      <details class="card" open>
-        <summary>Kerja Praktik - PT Telkom Indonesia Witel Aceh Barat</summary>
-        <p>Mengerjakan sistem bot Telegram untuk pencatatan dan pelacakan kendala order.</p>
-      </details>
-      <details class="card">
-        <summary>Seminar Kerja Praktik</summary>
-        <p>Mempresentasikan sistem bot Telegram yang dikerjakan selama Kerja Praktik.</p>
-      </details>
+
+      <div class="card exp-item">
+        <img src="kp.jpeg" alt="Kerja Praktik">
+        <div>
+          <span class="tag">2026</span>
+          <h4>Kerja Praktik di PT Telkom Indonesia Witel Aceh Barat</h4>
+          <p>Mengerjakan bot Telegram dengan Python yang terhubung ke Google Apps Script dan Google Sheets untuk mencatat dan memantau kendala order.</p>
+        </div>
+      </div>
+
+      <div class="card exp-item">
+        <img src="seminar.jpeg" alt="Seminar Kerja Praktik">
+        <div>
+          <span class="tag">2026</span>
+          <h4>Seminar Kerja Praktik</h4>
+          <p>Mempresentasikan sistem bot Telegram yang dikerjakan selama Kerja Praktik.</p>
+        </div>
+      </div>
+
+      <!-- Kalau tidak ikut organisasi, hapus dari <div class="card exp-item"> ini sampai </div> penutupnya -->
+      <div class="card exp-item">
+        <img src="organisasi.jpeg" alt="Organisasi">
+        <div>
+          <span class="tag">Organisasi</span>
+          <h4>Himpunan Mahasiswa Teknologi informasi</h4>
+          <p>Dana dan Usaha</p>
+        </div>
+      </div>
     </section>
 
     <!-- 6. PORTFOLIO: data-type dipakai untuk filter -->
@@ -100,27 +126,34 @@
       <h3>🗂️ Portfolio</h3>
       <div class="filters">
         <button class="filter active" data-filter="all">Semua</button>
-        <button class="filter" data-filter="program">Program & Data</button>
-        <button class="filter" data-filter="desain">Desain & AR</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="python">Python</button>
+        <button class="filter" data-filter="desain">Desain</button>
       </div>
       <div class="grid">
-        <article class="card project" data-type="program" data-info="Bot Python terhubung ke Google Apps Script dan Google Sheets, dengan peran SuperAdmin dan Sales.">
-          <div class="cover">🤖</div>
-          <h4>Bot Telegram Kendala Order</h4><button class="btn detail">Detail</button>
+        <article class="card project" data-type="web" data-info="Website portofolio pribadi yang dibuat dengan HTML, CSS, dan JavaScript, berisi 7 bagian dan banyak fitur interaktif.">
+          <img class="thumb" src="proyek-web.png" alt="Website My Digital CV">
+          <h4>Website My Digital CV</h4>
+          <span class="tag">Web</span>
+          <p class="desc">Website portofolio pribadi untuk tugas pembuatan website.</p>
+          <button class="btn detail">Detail</button>
         </article>
-        <article class="card project" data-type="program" data-info="Proyek kelompok: mengelompokkan komentar tentang program MBG dengan K-Means di Google Colab.">
-          <div class="cover">📊</div>
-          <h4>Clustering Komentar MBG</h4><button class="btn detail">Detail</button>
+        <article class="card project" data-type="python" data-info="Bot Python terhubung ke Google Apps Script dan Google Sheets, dengan peran SuperAdmin dan Sales.">
+          <img class="thumb" src="proyek-bot.png" alt="Bot Telegram">
+          <h4>Bot Telegram Kendala Order</h4>
+          <span class="tag">Python</span>
+          <p class="desc">Bot untuk mencatat dan memantau kendala order.</p>
+          <button class="btn detail">Detail</button>
         </article>
         <article class="card project" data-type="desain" data-info="Tugas UI/UX di Figma: 10 layar aplikasi pemesanan makanan.">
-          <div class="cover">🍜</div>
-          <h4>UI/UX YukMakan</h4><button class="btn detail">Detail</button>
+          <img class="thumb" src="proyek-yukmakan.png" alt="UI/UX YukMakan">
+          <h4>UI/UX YukMakan</h4>
+          <span class="tag">Desain</span>
+          <p class="desc">Rancangan 10 layar aplikasi pemesanan makanan di Figma.</p>
+          <button class="btn detail">Detail</button>
         </article>
-        <article class="card project" data-type="desain" data-info="Tugas Augmented Reality dengan Unity bertema buah mangga.">
-          <div class="cover">🥭</div>
-          <h4>AR Buah Mangga</h4><button class="btn detail">Detail</button>
-        </article>
-      </div>
+
+              </div>
     </section>
 
     <!-- 7. CONTACT ME -->
